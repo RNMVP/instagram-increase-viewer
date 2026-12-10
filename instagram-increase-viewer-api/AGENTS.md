@@ -48,7 +48,7 @@ Cada BC tem **um único módulo Nest**, `<bc>.module.ts`, na raiz, ao lado do `G
 
 - Aggregate root fica em `entities/`. `application/queries/` guarda as portas de leitura que outros BCs consomem, junto com seus views.
 - Cada tabela é lida e escrita só pelo contexto dono. Quem precisa do dado de outro contexto pede a ele, pela porta, pela query ou pelo serviço dele, e não há chave estrangeira entre contextos.
-- O `src/shared/` é o núcleo compartilhado, de lista fechada (banco, relógio, validação do ambiente, envelope de erro). Nada entra nele sem decisão do usuário, ele não importa de nenhum contexto e fica fora da regra do módulo único.
+- O `src/shared/` é o núcleo compartilhado, de lista fechada (banco, fila de jobs pg-boss, relógio, validação do ambiente, envelope de erro). Nada entra nele sem decisão do usuário, ele não importa de nenhum contexto e fica fora da regra do módulo único.
 - O laço periódico de um contexto (varredura, sincronização) mora na `infrastructure/` do próprio contexto e é provider do módulo único dele, nunca um módulo avulso.
 - Em `src/` só há as pastas dos contextos do `GLOSSARY-MAP.md` e o `shared/`, além da raiz de composição (`main.ts`, `app.module.ts`), que pode importar de todos os contextos.
 

@@ -14,7 +14,7 @@ Um conjunto de ADRs (em `docs/adr/` e `instagram-increase-viewer-api/src/<bc>/do
 - Todo conteúdo gerado por IA passa por aprovação humana antes de publicar.
 - Formatos: imagem, carrossel, Reels, Stories.
 - IA: Claude para texto; gerador externo de imagem/vídeo (Higgsfield, ElevenLabs ou similar).
-- Hospedagem: VPS com Docker.
+- Hospedagem: VPS com Docker (Postgres, `api`, `worker`; sem Redis).
 - Skills por sessão: tickets `grilling` chamam `grilling` + `domain-modeling`; `research` chama `research`.
 - Vocabulário acordado (vai para os `GLOSSARY.md` quando os bounded contexts forem decididos):
   - **Conta Conectada**: conta profissional própria autorizada via OAuth; o sistema publica nela e lê suas métricas.
@@ -29,6 +29,7 @@ Um conjunto de ADRs (em `docs/adr/` e `instagram-increase-viewer-api/src/<bc>/do
 
 - [Capacidades e limites da API oficial do Instagram para o MVP](issues/02-capacidades-api-instagram.md): Standard Access basta para contas próprias; publicação só por URL pública; limite de posts lido em runtime; métricas somem em 24 h–90 dias (Retrato diário obrigatório); webhooks exigem Live + verificação de empresa.
 - [Qual gerador de imagem e vídeo integrar](issues/03-geradores-de-midia.md): Higgsfield (assíncrona, Soul ID, mais barata) com fal.ai de plano B; ElevenLabs só para áudio; clipes ≤ 30 s e URLs de resultado expiram → baixar para storage próprio.
+- [Banco, ORM e mecanismo de agendamento](issues/04-persistencia-e-filas.md): Postgres + Drizzle (schema por contexto) + pg-boss como fila transacional, sem Redis; `api` e `worker` da mesma imagem conversam só pelo banco (ADR 0001).
 
 ## Not yet specified
 
