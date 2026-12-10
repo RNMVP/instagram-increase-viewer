@@ -2,7 +2,7 @@
 
 Type: grilling
 Status: open
-Blocked by: 02
+Blocked by: 02, 11
 Map: [Gestão e crescimento de contas próprias do Instagram](../map.md)
 
 ## Question
