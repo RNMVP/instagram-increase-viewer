@@ -1,0 +1,152 @@
+{
+  ".agents/skills/diagnosing-bugs/scripts/hitl-loop.template.sh": {
+    "mtime": 1796905686.1492307,
+    "seen": 1796944905.2090635,
+    "ast_hash": "798a4f0d6a526f8dda2494b6f6d39d79",
+    "semantic_hash": "798a4f0d6a526f8dda2494b6f6d39d79"
+  },
+  ".agents/skills/git-guardrails-claude-code/scripts/block-dangerous-git.sh": {
+    "mtime": 1796905686.2110076,
+    "seen": 1796944905.2090635,
+    "ast_hash": "8cdf6c38e301f8c7c60f75e5c45fa023",
+    "semantic_hash": "8cdf6c38e301f8c7c60f75e5c45fa023"
+  },
+  ".agents/skills/setup-ts-deep-modules/dependency-cruiser.config.cjs": {
+    "mtime": 1796905686.1991522,
+    "seen": 1796944905.2090635,
+    "ast_hash": "e09ac491277866e6251a5360ad105d6e",
+    "semantic_hash": "e09ac491277866e6251a5360ad105d6e"
+  },
+  ".agents/skills/wizard/template.sh": {
+    "mtime": 1796905686.1861322,
+    "seen": 1796944905.2090635,
+    "ast_hash": "2957d674729175381dcf3593274dcc3e",
+    "semantic_hash": "2957d674729175381dcf3593274dcc3e"
+  },
+  ".claude/skills/diagnosing-bugs/scripts/hitl-loop.template.sh": {
+    "mtime": 1796905686.1492307,
+    "seen": 1796944905.2090635,
+    "ast_hash": "798a4f0d6a526f8dda2494b6f6d39d79",
+    "semantic_hash": "798a4f0d6a526f8dda2494b6f6d39d79"
+  },
+  ".claude/skills/git-guardrails-claude-code/scripts/block-dangerous-git.sh": {
+    "mtime": 1796905686.2110076,
+    "seen": 1796944905.2090635,
+    "ast_hash": "8cdf6c38e301f8c7c60f75e5c45fa023",
+    "semantic_hash": "8cdf6c38e301f8c7c60f75e5c45fa023"
+  },
+  ".claude/skills/setup-ts-deep-modules/dependency-cruiser.config.cjs": {
+    "mtime": 1796905686.1991522,
+    "seen": 1796944905.2090635,
+    "ast_hash": "e09ac491277866e6251a5360ad105d6e",
+    "semantic_hash": "e09ac491277866e6251a5360ad105d6e"
+  },
+  ".claude/skills/wizard/template.sh": {
+    "mtime": 1796905686.1861322,
+    "seen": 1796944905.2090635,
+    "ast_hash": "2957d674729175381dcf3593274dcc3e",
+    "semantic_hash": "2957d674729175381dcf3593274dcc3e"
+  },
+  "instagram-increase-viewer-api/.oxlintrc.json": {
+    "mtime": 1796904918.204129,
+    "seen": 1796944905.2090635,
+    "ast_hash": "f40a087d3f25d466bc915d1dffb2d587",
+    "semantic_hash": "f40a087d3f25d466bc915d1dffb2d587"
+  },
+  "instagram-increase-viewer-api/nest-cli.json": {
+    "mtime": 1796904918.2056465,
+    "seen": 1796944905.2090635,
+    "ast_hash": "fa439650fa28a1a7aa8c2b6d81c8cc20",
+    "semantic_hash": "fa439650fa28a1a7aa8c2b6d81c8cc20"
+  },
+  "instagram-increase-viewer-api/package.json": {
+    "mtime": 1796905866.46754,
+    "seen": 1796944905.2090635,
+    "ast_hash": "7ddd31d85fe338bc9a72f959c30f4a8c",
+    "semantic_hash": "7ddd31d85fe338bc9a72f959c30f4a8c"
+  },
+  "instagram-increase-viewer-api/src/app.module.ts": {
+    "mtime": 1796905874.513466,
+    "seen": 1796944905.2090635,
+    "ast_hash": "ab5f7209e9965b315b1b0531800416a5",
+    "semantic_hash": "ab5f7209e9965b315b1b0531800416a5"
+  },
+  "instagram-increase-viewer-api/src/main.ts": {
+    "mtime": 1796904918.209661,
+    "seen": 1796944905.2090635,
+    "ast_hash": "02d39215f2a2e78410f9ae85dd6d3a0c",
+    "semantic_hash": "02d39215f2a2e78410f9ae85dd6d3a0c"
+  },
+  "instagram-increase-viewer-api/tsconfig.build.json": {
+    "mtime": 1796904918.206666,
+    "seen": 1796944905.2090635,
+    "ast_hash": "579a0a489eb3f5e070976fb906003d98",
+    "semantic_hash": "579a0a489eb3f5e070976fb906003d98"
+  },
+  "instagram-increase-viewer-api/tsconfig.json": {
+    "mtime": 1796904918.2076657,
+    "seen": 1796944905.2090635,
+    "ast_hash": "5f4659032e90884b616586b8684c582f",
+    "semantic_hash": "5f4659032e90884b616586b8684c582f"
+  },
+  "instagram-increase-viewer-api/vitest.config.e2e.ts": {
+    "mtime": 1796904918.2076657,
+    "seen": 1796944905.2090635,
+    "ast_hash": "c3bedd685a25f717f8c2e75136744932",
+    "semantic_hash": "c3bedd685a25f717f8c2e75136744932"
+  },
+  "instagram-increase-viewer-api/vitest.config.ts": {
+    "mtime": 1796904918.2076657,
+    "seen": 1796944905.2090635,
+    "ast_hash": "4e8c952f8e7a8e16430c1e2cab50968d",
+    "semantic_hash": "4e8c952f8e7a8e16430c1e2cab50968d"
+  },
+  "instagram-increase-viewer-client/app/layout.tsx": {
+    "mtime": 1796905206.633495,
+    "seen": 1796944905.2090635,
+    "ast_hash": "70f839ece80281c576701dc08f055685",
+    "semantic_hash": "70f839ece80281c576701dc08f055685"
+  },
+  "instagram-increase-viewer-client/app/page.tsx": {
+    "mtime": 1796905206.6380765,
+    "seen": 1796944905.2090635,
+    "ast_hash": "7960d56e7fc48ecd789e2fd32155fa90",
+    "semantic_hash": "7960d56e7fc48ecd789e2fd32155fa90"
+  },
+  "instagram-increase-viewer-client/eslint.config.mjs": {
+    "mtime": 1796905206.5037541,
+    "seen": 1796944905.2090635,
+    "ast_hash": "dfa1f5f6a7037bf39dc510f30b180002",
+    "semantic_hash": "dfa1f5f6a7037bf39dc510f30b180002"
+  },
+  "instagram-increase-viewer-client/next.config.ts": {
+    "mtime": 1796905253.306609,
+    "seen": 1796944905.2090635,
+    "ast_hash": "8bfc024490e5b4c0d41a019749c839ef",
+    "semantic_hash": "8bfc024490e5b4c0d41a019749c839ef"
+  },
+  "instagram-increase-viewer-client/package.json": {
+    "mtime": 1796905253.307625,
+    "seen": 1796944905.2090635,
+    "ast_hash": "d587446912ffd0a3238ae20f5799ac3e",
+    "semantic_hash": "d587446912ffd0a3238ae20f5799ac3e"
+  },
+  "instagram-increase-viewer-client/tsconfig.json": {
+    "mtime": 1796905253.307625,
+    "seen": 1796944905.2090635,
+    "ast_hash": "02fc19ad21338c2ab820a70136310db4",
+    "semantic_hash": "02fc19ad21338c2ab820a70136310db4"
+  },
+  "package.json": {
+    "mtime": 1796907256.6782742,
+    "seen": 1796944905.2090635,
+    "ast_hash": "db6b17eb34fb554f2ce09f11fada8b04",
+    "semantic_hash": "db6b17eb34fb554f2ce09f11fada8b04"
+  },
+  "skills-lock.json": {
+    "mtime": 1796905738.7418025,
+    "seen": 1796944905.2090635,
+    "ast_hash": "cb6a717022c1ba92fae87abe2f3e9d42",
+    "semantic_hash": "cb6a717022c1ba92fae87abe2f3e9d42"
+  }
+}
