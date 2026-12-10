@@ -1,7 +1,7 @@
 # Banco, ORM e mecanismo de agendamento
 
 Type: grilling
-Status: open
+Status: claimed
 Blocked by: -
 Map: [Gestão e crescimento de contas próprias do Instagram](../map.md)
 
