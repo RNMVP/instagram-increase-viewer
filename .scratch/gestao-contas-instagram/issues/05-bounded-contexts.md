@@ -1,7 +1,7 @@
 # Bounded contexts do back e seus glossários
 
 Type: grilling
-Status: open
+Status: claimed
 Blocked by: -
 Map: [Gestão e crescimento de contas próprias do Instagram](../map.md)
 
